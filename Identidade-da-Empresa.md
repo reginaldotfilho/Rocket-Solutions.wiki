@@ -32,7 +32,21 @@ Ser reconhecida como uma referência em soluções de tecnologia, destacando-se 
 
 ## Organograma simplificado
 
-...
+```mermaid
+graph TD
+    A[Gerente]
+    A --> B[Financeiro]
+    A --> C[Administrativo]
+    A --> D[Marketing]
+
+    B --> E[Suporte Técnico]
+    C --> E
+    D --> E
+
+    E --> F[Recepção]
+```
+
+
 
 ## Funcionários
 
