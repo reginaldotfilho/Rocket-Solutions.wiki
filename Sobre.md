@@ -1,6 +1,6 @@
-# Introdução
+# Sobre a Empresa
 
-## Nome da empresa:
+## Nome da Empresa:
 
 Rocket Solutions
 
