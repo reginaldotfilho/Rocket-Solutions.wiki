@@ -36,13 +36,12 @@ Ser reconhecida como uma referência em soluções de tecnologia, destacando-se 
 
 ## Quantidade de Funcionários
 
-...
-
-## Setores
-
-- Recepção
-- Administrativo
-- Financeiro
-- Marketing
-- Suporte Técnico
-- Gerência
+| Setor | Quantidade |
+|---------|---------:|
+| Recepção | 2 |
+| Administrativo | 3 |
+| Financeiro | 2 |
+| Marketing | 2 |
+| Suporte Técnico | 6 |
+| Gerência | 1 |
+| **Total** | **16** |
