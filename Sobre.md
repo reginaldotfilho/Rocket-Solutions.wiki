@@ -4,12 +4,23 @@
 
 Rocket Solutions
 
-
 ## Missão:
+
+Fornecer soluções tecnológicas eficientes, inovadoras e acessíveis, atendendo às necessidades dos clientes com agilidade, transparência e compromisso, contribuindo para o crescimento e a transformação digital de seus negócios.
 
 ## Visão:
 
-## Organograma Simplificado:
+Ser reconhecida como uma referência em soluções de tecnologia, destacando-se pela excelência no atendimento, confiança dos clientes e capacidade de entregar resultados práticos e inovadores.
+
+## Valores:
+
+- Transparência: atuar com ética, honestidade e clareza em todas as relações.
+- Agilidade: oferecer soluções rápidas e eficientes para atender às demandas dos clientes.
+- Inovação: buscar constantemente novas tecnologias e melhorias nos serviços prestados.
+- Compromisso com o Cliente: compreender as necessidades de cada cliente e entregar soluções de valor.
+- Qualidade: manter elevados padrões técnicos em todos os projetos e serviços.
+
+## Organograma simplificado:
 
 ## Quantidade de Funcionários:
 
