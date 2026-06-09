@@ -34,7 +34,7 @@ Ser reconhecida como uma referência em soluções de tecnologia, destacando-se 
 
 ...
 
-## Quantidade de Funcionários
+## Funcionários
 
 | Setor | Quantidade |
 |---------|---------:|
