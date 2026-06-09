@@ -1,18 +1,26 @@
-# Sobre a Empresa
+# Identidade da Empresa
 
-## Nome da Empresa:
+---
+
+## Nome da Empresa
 
 Rocket Solutions
 
-## Missão:
+## Sobre a Empresa
+
+A Rocket Solutions é uma empresa especializada em soluções de tecnologia da informação, oferecendo serviços de infraestrutura de redes, suporte técnico, administração de servidores e implementação de soluções corporativas para empresas.
+
+---
+
+## Missão
 
 Fornecer soluções tecnológicas eficientes, inovadoras e acessíveis, atendendo às necessidades dos clientes com agilidade, transparência e compromisso, contribuindo para o crescimento e a transformação digital de seus negócios.
 
-## Visão:
+## Visão
 
 Ser reconhecida como uma referência em soluções de tecnologia, destacando-se pela excelência no atendimento, confiança dos clientes e capacidade de entregar resultados práticos e inovadores.
 
-## Valores:
+## Valores
 
 - Transparência: atuar com ética, honestidade e clareza em todas as relações.
 - Agilidade: oferecer soluções rápidas e eficientes para atender às demandas dos clientes.
@@ -20,15 +28,21 @@ Ser reconhecida como uma referência em soluções de tecnologia, destacando-se 
 - Compromisso com o Cliente: compreender as necessidades de cada cliente e entregar soluções de valor.
 - Qualidade: manter elevados padrões técnicos em todos os projetos e serviços.
 
-## Organograma simplificado:
+---
 
-## Quantidade de Funcionários:
+## Organograma simplificado
 
-## Setores:
+...
 
+## Quantidade de Funcionários
+
+...
+
+## Setores
+
+- Recepção
 - Administrativo
 - Financeiro
 - Marketing
 - Suporte Técnico
-- Gerente
-- Recepção
+- Gerência
