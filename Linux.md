@@ -14,6 +14,7 @@ Atualize a lista de pacotes e instale o pacote `linuxlogo`:
 
 ```bash
 apt install linuxlogo
+
 ```
 # Configuração
 
