@@ -44,7 +44,7 @@ allow-hotplug enp0s8
 iface enp0s8 inet static
 address 192.168.101.10/24
 ```
-5. Após isso de CRTL + O e CRTL + x para sair do editor de texto e salvar
+5. Após isso de ```CRTL + O``` para Salvar o script, logo após de ```ENTER``` e aperte ```CRTL + x``` para sair do editor de texto.
 6. para dar um restart no adaptador ```systemctl restart networking```
 
 # Instalação e Configuração do DNS
