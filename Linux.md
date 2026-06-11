@@ -15,7 +15,6 @@ Atualize a lista de pacotes e instale o pacote `linuxlogo`:
 ```bash
 apt install linuxlogo
 
-<img width="712" height="483" alt="image" src="https://github.com/user-attachments/assets/eb730d19-1230-4580-9b25-16e7bf2a8548" />
 
 
 ```
