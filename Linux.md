@@ -1,10 +1,10 @@
-# 🚀 Início
+# Início
 
 Para este projeto, definimos o domínio/identificação do servidor como **SRV-Rocket**. Essa nomenclatura será utilizada como referência ao ambiente durante a configuração e administração do sistema.
 
 ---
 
-# 🐧 Instalação e Configuração do Linux Logo
+#  Instalação e Configuração do Linux Logo
 
 O **Linux Logo** é uma ferramenta simples que exibe informações do sistema e uma representação visual da distribuição Linux durante o login em terminais locais.
 
