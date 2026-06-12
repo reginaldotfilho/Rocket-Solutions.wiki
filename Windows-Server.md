@@ -26,8 +26,7 @@ Criado para unificar as duas interfaces de rede do servidor.
 7. Configurar o modo de balanceamento Hash de Endereço.
 8. Aplicar as configurações.
 
-Inserir AQUI a imagem do nome do servidor e agrupamento NIC criado.
-
+<img width="906" height="484" alt="NIC" src="https://github.com/user-attachments/assets/f56076bc-cc6b-4580-a19c-6f813b865409" />
 ---
 
 ## Serviço DNS
@@ -53,7 +52,7 @@ Foram realizados testes para validar o funcionamento da rede e do serviço DNS.
 - Teste de conectividade com a Internet.
 - Acesso a páginas web pelo navegador.
 
-Inserir AQUI a imagem dos testes realizados.
+<img width="682" height="623" alt="Pings" src="https://github.com/user-attachments/assets/d3f4b1c9-117a-4704-95a3-a89c2044d081" />
 
 ---
 
@@ -68,4 +67,4 @@ Foi realizado o teste de acesso remoto ao servidor Debian utilizando o software 
 5. Informar o usuário root com comando `su`.
 6. Acessar o terminal com privilégios administrativos.
 
-Inserir AQUI a imagem da conexão SSH via PuTTY.
+<img width="660" height="417" alt="putty" src="https://github.com/user-attachments/assets/c3beec8c-477e-4a53-b970-b81539a28abf" />
