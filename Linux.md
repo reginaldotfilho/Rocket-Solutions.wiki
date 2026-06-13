@@ -94,34 +94,46 @@ Portas utilizadas
 flush ruleset
 
 table inet filter {
+
          chain input {
-                  type filter hook input priority filter;
-                  policy drop;
-                  iif lo accept;
-                  ct state established,related accept;
-                  iif "enp4s0" ip protocol icmp icmp type echo-request accept;
-                  iif "enp4s0" tcp dport 22 accept;
-                  iif "enp4s0" tcp dport 53 accept;
-                  iif "enp4s0" udp dport 53 accept;
-                  iif "enp0s31f6" tcp dport 19999 accept;
+                  type filter hook input priority filter; # Chain de entrada (pacotes destinados ao próprio servidor)
+                  policy drop; # Bloqueia tudo por padrão (segurança máxima)
+
+                  iif lo accept; # Libera tráfego da interface loopback (localhost)
+                  ct state established,related accept; # Permite conexões já estabelecidas ou relacionadas
+
+                  iif "enp4s0" ip protocol icmp icmp type echo-request accept; # Permite ping (ICMP echo request) vindo da rede enp4s0
+                  iif "enp4s0" tcp dport 22 accept; # Permite SSH (porta 22) na interface enp4s0
+                  iif "enp4s0" tcp dport 53 accept; # Permite DNS via TCP (raramente usado, mas válido)
+                  iif "enp4s0" udp dport 53 accept; # Permite DNS via UDP (principal protocolo DNS)
+
+                  iif "enp0s31f6" tcp dport 19999 accept;  # Permite acesso ao Netdata (monitoramento web)
          }
+
          chain forward {
-                  type filter hook forward priority filter;
-                  policy drop;
-                  ct state established,related accept;
-                  iif "enp4s0" oif "enp0s31f6" tcp dport 53 accept;
-                  iif "enp4s0" oif "enp0s31f6" udp dport 53 accept;
-                  iif "enp4s0" oif "enp0s31f6" ip protocol tcp tcp dport {80,443} accept;
+                  type filter hook forward priority filter; # Chain para tráfego roteado (entre redes/interfaces)
+                  policy drop; # Bloqueia encaminhamento por padrão
+
+                  ct state established,related accept; # Permite tráfego já estabelecido (retorno de conexões)
+
+                  iif "enp4s0" oif "enp0s31f6" tcp dport 53 accept; # Permite DNS TCP da LAN para internet
+                  iif "enp4s0" oif "enp0s31f6" udp dport 53 accept; # Permite DNS UDP da LAN para internet
+
+                  iif "enp4s0" oif "enp0s31f6" ip protocol tcp tcp dport {80,443} accept; # Permite HTTP e HTTPS (web) da LAN para internet
          }
+
          chain output {
-                  type filter hook output priority filter;
+                  type filter hook output priority filter; # Chain de saída (tráfego gerado pelo próprio servidor)
+                  # policy accept (implícito) # Saída liberada por padrão (não bloqueada)
          }
 }
+
 table ip nat {
          chain postrouting {
-                  type nat hook postrouting priority 100;
-                  policy accept;
-                  oif "enp0s31f6" masquerade
+                  type nat hook postrouting priority 100; # NAT aplicado após roteamento
+                  policy accept; # Permite processamento normal do NAT
+
+                  oif "enp0s31f6" masquerade # Faz NAT (masquerade) para saída pela interface WAN
          }
 }
 ```
