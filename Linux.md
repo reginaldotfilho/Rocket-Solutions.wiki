@@ -70,7 +70,7 @@ cache-size=1000
 6. Para restart use o comando ```systemctl restart dnsmasq```
 
 # Configuração do Firewall
-Será necessário fazer uma configuração firewall no servidor Debian para que seja permitido apenas os acessos de apenas serviços necessários.
+Será necessário fazer uma configuração firewall no servidor Debian para que seja permitido somente os acessos de serviços necessários.
 
 <br>
 
