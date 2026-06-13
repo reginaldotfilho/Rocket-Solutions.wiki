@@ -61,13 +61,70 @@ interface=enp0s8
 bind-interfaces
 
 #DNS
-listen-addrress=192.168.10.101
+listen-address=192.168.10.101
 server=8.8.8.8
 server=8.8.4.4
 cache-size=1000
 ```
 
 6. Para restart use o comando ```systemctl restart dnsmasq```
+
+# Configuração do firewall
+Será necessário fazer uma configuração firewall no servidor Debian para que seja permitido apenas os acessos de apenas serviços necessários.
+
+<br>
+
+Portas utilizadas
+| Protocolo | Porta | Serviço |
+|---|---|---|
+| ICMP | - | Ping |
+| TCP | 22 | SSH |
+| TCP/UDP | 53 | DNS |
+| TCP | 80 | HTTP |
+| TCP | 443 | HTTPS |
+
+### Passo a Passo
+1. O arquivo de configuração geral de firewall no Debian é nftables.conf
+2. Vá para ```/etc```
+3. Use o comando ```nano nftables.conf```
+4. Dentro do arquivo, escreva:
+```bash
+#!/usr/sbin/nft -f
+
+flush ruleset
+
+table inet filter {
+         chain input {
+                  type filter hook input priority filter;
+                  policy drop;
+                  iif lo accept;
+                  ct state established,related accept;
+                  iif "enp4s0" ip protocol icmp icmp type echo-request accept;
+                  iif "enp4s0" tcp dport 22 accept;
+                  iif "enp4s0" tcp dport 53 accept;
+                  iif "enp4s0" udp dport 53 accept;
+                  iif "enp0s31f6" tcp dport 19999 accept;
+         }
+         chain forward {
+                  type filter hook forward priority filter;
+                  policy drop;
+                  ct state established,related accept;
+                  iif "enp4s0" oif "enp0s31f6" tcp dport 53 accept;
+                  iif "enp4s0" oif "enp0s31f6" udp dport 53 accept;
+                  iif "enp4s0" oif "enp0s31f6" ip protocol tcp tcp dport {80,443} accept;
+         }
+         chain output {
+                  type filter hook output priority filter;
+         }
+}
+table ip nat {
+         chain postrouting {
+                  type nat hook postrouting priority 100;
+                  policy accept;
+                  oif "enp0s31f6" masquerade
+         }
+}
+```
 
 
 
