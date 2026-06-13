@@ -27,6 +27,7 @@ Criado para unificar as duas interfaces de rede do servidor.
 8. Aplicar as configurações.
 
 <img width="906" height="484" alt="NIC" src="https://github.com/user-attachments/assets/f56076bc-cc6b-4580-a19c-6f813b865409" />
+
 ---
 
 ## Serviço DNS
