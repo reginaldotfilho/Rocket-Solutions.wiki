@@ -69,3 +69,42 @@ Foi realizado o teste de acesso remoto ao servidor Debian utilizando o software 
 6. Acessar o terminal com privilégios administrativos.
 
 <img width="660" height="417" alt="putty" src="https://github.com/user-attachments/assets/c3beec8c-477e-4a53-b970-b81539a28abf" />
+
+---
+
+## Active Directory Domain Services (AD DS)
+
+Abrir o Gerenciador do servidor para a instalação da função AD DS, promovendo o servidor SRV-Rocket a Controlador de Domínio da infraestrutura da Rocket Solutions.
+
+### Promoção a Controlador de Domínio
+
+1. Selecionar a notificação de pós-implantação.
+2. Promover o servidor a Controlador de Domínio.
+3. Criar uma nova floresta.
+4. Definir o nome do domínio `rocket.tec`.
+5. Configurar a senha do modo de restauração.
+6. Concluir o assistente de configuração.
+7. Reiniciar o servidor.
+
+Inserir AQUI a imagem do domínio rocket.tec configurado em Usuários e Computadores do Active Directory.
+
+---
+
+## Serviço DHCP
+
+Abrir o Gerenciador do Servidor para a instalação da função Servidor DHCP, responsável pela distribuição automática de endereços IP aos dispositivos da rede.
+
+### Configuração do Escopo
+
+- Faixa de distribuição: `192.168.10.100 – 192.168.10.199`
+- Gateway: `192.168.10.1` (Firewall)
+- Domínio: `rocket.tec` (obtido automáticamente)
+- DNS: `192.168.10.10` (obtido automáticamente)
+
+Ao final, deve-se ativar o escopo para serviço funcionar.
+
+### Teste de Distribuição
+
+Foi realizado um teste de obtenção automática de endereço IP através do DHCP, validando a comunicação entre o cliente e o servidor DHCP.
+
+Inserir AQUI a imagem do comando ipconfig no PC do usuário.
