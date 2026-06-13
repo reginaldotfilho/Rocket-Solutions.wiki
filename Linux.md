@@ -69,7 +69,7 @@ cache-size=1000
 
 6. Para restart use o comando ```systemctl restart dnsmasq```
 
-# Configuração do firewall
+# Configuração do Firewall
 Será necessário fazer uma configuração firewall no servidor Debian para que seja permitido apenas os acessos de apenas serviços necessários.
 
 <br>
@@ -138,5 +138,31 @@ table ip nat {
 }
 ```
 
+# Blacklist
+Após a configuração do Firewall, criaremos a **Blacklist** para realizar o bloqueio de acesso de alguns sites. Para isso:
 
+### Passo a Passo
 
+1. Entre em ```/etc```
+2. Entre em ```dnsmasq.d```
+3. Crie e edite o arquivo ```nano blacklist.conf```
+4. Neste arquivo você definirá os sites que serão bloqueados para o usuário da rede. Exemplo de script:
+```bash
+# Blacklist
+address=/instagram.com/0.0.0.0
+address=/netflix.com/0.0.0.0
+address=/roblox.com/0.0.0.0
+address=/globo.com/0.0.0.0
+```
+↳ Nessa configuração os domínios foram bloqueados através do DNS.
+
+5. Ainda no blacklist.conf, aplique também o seguinte script:
+```bash
+domain-needed
+conf-file=/etc/dnsmasq.d/blacklist.conf
+```
+↳ domain-needed impede consultas sem domínio válido.
+↳ conf-file carrega o arquivo blacklist.conf no dnsmasq.
+
+6. Salve a alteração e saia
+7. Não se esqueça de reiniciar o serviço: ```systemctl restart dnsmasq```
