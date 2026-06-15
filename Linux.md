@@ -176,5 +176,5 @@ Para instalar o Netdata, que é o gerenciador de recursos do servidor , o proces
 4. Por segurança, aplique um restart ao netdata: ```systemctl restart netdata ```
 5. E pronto. Você pode acessar o netdata através do computador que possuir o acesso através da rede (porta 19999). No nosso caso, concedemos o acesso a porta "enp4s0".
 
-<img width="1200" height="600" alt="Netdata" src="https://github.com/user-attachments/assets/2fa6af04-029f-4e78-968c-e02860adbf9d" />
+<img width="1200" height="550" alt="Netdata" src="https://github.com/user-attachments/assets/2fa6af04-029f-4e78-968c-e02860adbf9d" />
 
