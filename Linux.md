@@ -107,7 +107,7 @@ table inet filter {
                   iif "enp4s0" tcp dport 53 accept; # Permite DNS via TCP (raramente usado, mas válido)
                   iif "enp4s0" udp dport 53 accept; # Permite DNS via UDP (principal protocolo DNS)
 
-                  iif "enp0s31f6" tcp dport 19999 accept;  # Permite acesso ao Netdata (monitoramento web)
+                  iif "enp4s0" tcp dport 19999 accept;  # Permite acesso ao Netdata (monitoramento web)
          }
 
          chain forward {
@@ -166,3 +166,12 @@ conf-file=/etc/dnsmasq.d/blacklist.conf
 
 6. Salve a alteração e saia
 7. Não se esqueça de reiniciar o serviço: ```systemctl restart dnsmasq```
+
+# Netdata
+Para instalar o Netdata, que é o gerenciador de recursos do servidor , o processo é bem simples. Basta seguir esse breve passo a passo:
+
+1. Acesse o servidor, dê o comando ```wget https://my-netdata.io/kickstart.sh```
+2. Adicione a devida permissão de execução ao script: ```chmod +x kickstart.sh```
+3. Execute o script através do comando ```./kickstart.sh```
+4. Por segurança, aplique um restart ao netdata: ```systemctl restart netdata ```
+5. E pronto. Você pode acessar o netdata através do computador que possuir o acesso através da rede (porta 19999). No nosso caso, concedemos o acesso a porta "enp4s0".
