@@ -86,7 +86,7 @@ Abrir o Gerenciador do servidor para a instalação da função AD DS, promovend
 6. Concluir o assistente de configuração.
 7. Reiniciar o servidor.
 
-Inserir AQUI a imagem do domínio rocket.tec configurado em Usuários e Computadores do Active Directory.
+<img width="100%" src="https://github.com/user-attachments/assets/4c165314-c1d7-4d33-a048-c0e9d21742a8" />
 
 ---
 
