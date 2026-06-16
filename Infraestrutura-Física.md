@@ -10,15 +10,15 @@ A infraestrutura da Rocket Solutions foi planejada em um ambiente corporativo si
 
 ### Cidade
 
-<img width="100%" src="https://github.com/user-attachments/assets/bcd23fa8-ca41-424a-bbc3-2d0c2b43dfa3">
+<img width="50%" src="https://github.com/user-attachments/assets/bcd23fa8-ca41-424a-bbc3-2d0c2b43dfa3">
 
 ### Bairro
 
-<img width="100%" src="https://github.com/user-attachments/assets/71ef6b2a-a9c8-47a9-8acc-eaa3fefdbdd7">
+<img width="50%" src="https://github.com/user-attachments/assets/71ef6b2a-a9c8-47a9-8acc-eaa3fefdbdd7">
 
 ### Planta do ambiente
 
-<img width="100%" src="https://github.com/user-attachments/assets/6d9a3377-2801-4f79-9283-1dfd2af8c1b7">
+<img width="50%" src="https://github.com/user-attachments/assets/6d9a3377-2801-4f79-9283-1dfd2af8c1b7">
 
 ---
 
@@ -26,7 +26,7 @@ A infraestrutura da Rocket Solutions foi planejada em um ambiente corporativo si
 
 A topologia física foi modelada no Cisco Packet Tracer para representar a disposição dos equipamentos e as conexões utilizadas na infraestrutura da Rocket Solutions.
 
-<img width="100%" src="https://github.com/user-attachments/assets/9775a934-1b52-4c81-a53a-b6cdccd33900">
+<img width="75%" src="https://github.com/user-attachments/assets/9775a934-1b52-4c81-a53a-b6cdccd33900">
 
 ---
 
@@ -55,19 +55,19 @@ A topologia física foi modelada no Cisco Packet Tracer para representar a dispo
 
 ### Firewall
 
-Inserir foto aqui
+<img width="50%" src="https://github.com/user-attachments/assets/cc599b11-cebb-4766-8871-d8959406b088" />
 
 ### Switch
 
-Inserir foto aqui
+<img width="50%" src="https://github.com/user-attachments/assets/e914c8fe-8eb4-4ab7-86dc-8480e90518a3" />
 
 ### Access Point
 
-Inserir foto aqui
+<img width="50%" src="https://github.com/user-attachments/assets/21e0e035-c94c-42cc-bceb-465842fd5768" />
 
 ### Windows Server
 
-Inserir foto aqui
+<img width="50%" src="https://github.com/user-attachments/assets/a969cae2-3c5a-4d54-ac16-b0a4e600b78e" />
 
 ### Servidor Web
 
@@ -83,4 +83,4 @@ Inserir foto aqui
 
 ### Computadores Clientes
 
-Inserir foto aqui
+<img width="50%" src="https://github.com/user-attachments/assets/267a53d7-b961-48cf-99bf-49cffe641db2" />
