@@ -107,4 +107,4 @@ Ao final, deve-se ativar o escopo para serviço funcionar.
 
 Foi realizado um teste de obtenção automática de endereço IP através do DHCP, validando a comunicação entre o cliente e o servidor DHCP.
 
-Inserir AQUI a imagem do comando ipconfig no PC do usuário.
+<img width="75%" src="https://github.com/user-attachments/assets/2ad26a91-bee0-4a1b-b977-f5a5ed21ad98" />
