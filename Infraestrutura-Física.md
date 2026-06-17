@@ -26,7 +26,7 @@ A infraestrutura da Rocket Solutions foi planejada em um ambiente corporativo si
 
 A topologia física foi modelada no Cisco Packet Tracer para representar a disposição dos equipamentos e as conexões utilizadas na infraestrutura da Rocket Solutions.
 
-<img width="75%" src="https://github.com/user-attachments/assets/9775a934-1b52-4c81-a53a-b6cdccd33900">
+<img width="75%" src="https://github.com/user-attachments/assets/9fdd1ad4-f311-441d-a88c-5fc60819cbb9" />
 
 ---
 
@@ -34,15 +34,18 @@ A topologia física foi modelada no Cisco Packet Tracer para representar a dispo
 
 ### Equipamentos de Rede
 
-- Firewall
 - Switch
 - Access Point
 
 ### Servidores
 
 - Windows Server
-- Servidor Web (WordPress)
-- Servidor de Aplicação (Tomcat)
+- Servidor Linux (Debian)
+  - Firewall
+  - WordPress
+  - Apache Tomcat
+  - MySQL
+  - Aplicação Java
 
 ### Dispositivos Finais
 
@@ -53,7 +56,7 @@ A topologia física foi modelada no Cisco Packet Tracer para representar a dispo
 
 ## Registro Fotográfico
 
-### Firewall
+### Debian
 
 <img width="50%" src="https://github.com/user-attachments/assets/cc599b11-cebb-4766-8871-d8959406b088" />
 
@@ -69,17 +72,9 @@ A topologia física foi modelada no Cisco Packet Tracer para representar a dispo
 
 <img width="50%" src="https://github.com/user-attachments/assets/a969cae2-3c5a-4d54-ac16-b0a4e600b78e" />
 
-### Servidor Web
-
-Inserir foto aqui
-
-### Servidor de Aplicação
-
-Inserir foto aqui
-
 ### Impressora de Rede
 
-Inserir foto aqui
+<img width="50%" src="https://github.com/user-attachments/assets/57e88188-b9cc-4b67-9cdc-15cb8c91a299" />
 
 ### Computadores Clientes
 
