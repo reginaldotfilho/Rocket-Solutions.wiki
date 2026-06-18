@@ -108,3 +108,56 @@ Ao final, deve-se ativar o escopo para serviço funcionar.
 Foi realizado um teste de obtenção automática de endereço IP através do DHCP, validando a comunicação entre o cliente e o servidor DHCP.
 
 <img width="75%" src="https://github.com/user-attachments/assets/2ad26a91-bee0-4a1b-b977-f5a5ed21ad98" />
+
+---
+
+## Bloqueio de Domínios por DNS
+
+Implementação de uma política de bloqueio de acesso a sites utilizando o serviço DNS do Windows Server.
+
+### Criação da Zona DNS
+
+Foi criada uma zona DNS para interceptar a resolução do domínio que será bloqueado.
+
+**Procedimento**
+
+1. Abrir o Gerenciador DNS.
+2. Acessar Zonas de Pesquisa Direta.
+3. Criar uma Nova Zona
+4. Exemplo passo a passo do assistente:
+
+1º Passo  
+<img width="505" height="390" alt="primeira tela" src="https://github.com/user-attachments/assets/dcc3a6db-bc11-419e-b8ff-1b0bc8796982" />
+
+2º Passo  
+<img width="505" height="393" alt="Tela2" src="https://github.com/user-attachments/assets/a4a1ead8-72cb-4872-97a7-e58adf5e2f2f" />
+
+3º Passo  
+<img width="504" height="388" alt="tela3" src="https://github.com/user-attachments/assets/2a6f42f3-38dc-406a-9f9b-1841b3894ca5" />
+
+4º Passo  
+<img width="508" height="390" alt="tela4" src="https://github.com/user-attachments/assets/c6d5601d-add0-4fc0-9f5f-e173aa783523" />
+
+5. Concluir o assistente
+
+### Configuração dos Registros
+
+Após a criação da zona, foram adicionados registros apontando para o servidor responsável por exibir a página de bloqueio.
+
+1. Acessar a zona criada
+2. Criar Novo Host (A ou AAAA)...
+3. Um deixado em branco e outro com `www`
+4. Levar o registro ao IP do servidor
+
+<img width="336" height="348" alt="zona1" src="https://github.com/user-attachments/assets/ba5af8db-236d-42b0-9d7e-2db9c43f25db" />
+
+5. Concluir o host
+
+Exemplos dos registros criados:
+
+- `instagram.com`
+- `www.instagram.com`
+
+Ambos apontando para: `192.168.10.10`.
+
+<img width="673" height="513" alt="VisaoGeral" src="https://github.com/user-attachments/assets/8124b391-20d5-42f5-b936-574cae970c54" />
