@@ -161,3 +161,55 @@ Exemplos dos registros criados:
 Ambos apontando para: `192.168.10.10`.
 
 <img width="673" height="513" alt="VisaoGeral" src="https://github.com/user-attachments/assets/8124b391-20d5-42f5-b936-574cae970c54" />
+
+---
+
+## Unidades Organizacionais (OUs)
+
+Foram criadas OUs para representar os setores da empresa:
+
+- Recepção
+- Administrativo
+- Financeiro
+- Marketing
+- Suporte Técnico
+- Gerência
+
+<img width="532" height="481" alt="OU&#39;s" src="https://github.com/user-attachments/assets/797b808d-11bd-42a4-92a7-ae8a4ac74778" />
+
+---
+
+## Estrutura de Compartilhamentos
+
+Foi criada uma pasta base no servidor para armazenamento dos arquivos corporativos.
+
+A partir dela, foram criadas pastas específicas para cada setor, permitindo a separação dos dados e o controle de acesso.
+
+### Estrutura
+
+- Compartilhado
+
+<img width="771" height="486" alt="pastas" src="https://github.com/user-attachments/assets/8626ac21-90fe-4a22-ae2b-616f8520784a" />
+
+---
+
+## Políticas de Grupo (GPOs)
+
+Foram implementadas políticas de grupo para padronização do ambiente corporativo e controle de acesso dos usuários.
+
+### Políticas Gerais
+
+Exemplos de políticas aplicadas:
+
+<img width="100%" src="https://github.com/user-attachments/assets/b32e7c4d-8fb3-474c-a8c7-cd644a4aa3ef" />
+
+### Políticas por Setor
+
+Além das políticas gerais, foram aplicadas configurações específicas conforme a necessidade de cada setor.
+
+Exemplos:
+
+- Recepção: restrições administrativas.
+- Financeiro: controle de dispositivos removíveis.
+- Suporte Técnico: permissões ampliadas para manutenção.
+- Gerência: acesso aos recursos exclusivos do setor.
