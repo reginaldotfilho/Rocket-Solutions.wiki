@@ -211,3 +211,15 @@ mysql -u root -p
 create user `dba`@`%` indentified by `sua senha aqui`;
 flush privileges;
 ```
+# Wordpress
+
+O Wordpress é uma ferramenta de adminstração e publicar sites sem precisar cria-lo do zero 
+
+Segue o passo a passo 
+
+1. Instalação do php. apt install php phpmyadmin (Atenção! [x] na marcação do apache2)
+2. systemctl restart apache2
+3. php -v. Para acessar o phpmyuadmin(ferramenta para adminstrar o banco de dados via web)
+4. ip_do_servidor/phpmyadmin
+
+
