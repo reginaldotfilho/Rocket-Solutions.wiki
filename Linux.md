@@ -178,3 +178,36 @@ Para instalar o Netdata, que é o gerenciador de recursos do servidor , o proces
 
 <img width="1200" height="550" alt="Netdata" src="https://github.com/user-attachments/assets/2fa6af04-029f-4e78-968c-e02860adbf9d" />
 
+# Aplicação Java
+Agora instalaremos uma aplicação web Java
+
+1. ```apt update```.
+2. ```apt install default-jdk```.
+
+**Para que o servidor web Java possa ser hospedado, Precisamos instalar o Apache tomcat. Para isso:** 
+
+3. ```apt install tomcat11 tomcat11-admin tomcat11-examples tomcat-docs```.
+4. Verifique o status com ```systemctl status tomcat11```
+5. Vamos agora ativár o administrador do Tomcat11. Caminho para entrar no Tomcat11: ```cd /etc/tomcat11```
+6. edite o arquivo de usuários  com: ```nano tomcat-users.xml```
+7. Edite o username e o password da chave "user" como preferir
+
+**Por último, vamos instalar o banco de dados mysql**
+
+8. ```install gnupg```
+9. ```wget https://dev.mysql.com/get/mysql-apt-config_0.8.39-1_all.deb```
+10. verifique se o pacote foi instalado com o comando ```ls``` 
+11. ```dpkg -i mysql-apt-config_0.8.39-1_all.deb```
+
+Para atualizar o repositório usa o comando: ```apt update```
+
+12. ```apt install mysql-server```. Escolha uma senha de sua preferência para o root (administrador do banco de dados)
+13. Executa o script de reforço de segurança. Reforçar a senha e aceitar as sugestões com (y)
+14. Crie o usuário para adminstrar o banco de dados 
+``` 
+mysql -u root -p
+
+
+create user `dba`@`%` indentified by `sua senha aqui`;
+flush privileges;
+```
