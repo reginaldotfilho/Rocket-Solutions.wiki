@@ -205,21 +205,53 @@ Para atualizar o repositório usa o comando: ```apt update```
 13. Executa o script de reforço de segurança. Reforçar a senha e aceitar as sugestões com (y)
 14. Crie o usuário para adminstrar o banco de dados 
 ``` 
-mysql -u root -p
+```mysql -u root -p```
 
 
-create user `dba`@`%` indentified by `sua senha aqui`;
-flush privileges;
+```create user `dba`@`%` indentified by `sua senha aqui`;```
+```flush privileges;```
 ```
 # Wordpress
 
 O Wordpress é uma ferramenta de adminstração e publicar sites sem precisar cria-lo do zero 
 
-Segue o passo a passo 
+Segue o passo a passo para a instalação do Php
 
-1. Instalação do php. apt install php phpmyadmin (Atenção! [x] na marcação do apache2)
-2. systemctl restart apache2
-3. php -v. Para acessar o phpmyuadmin(ferramenta para adminstrar o banco de dados via web)
+1. Instalação do php. ```apt install php phpmyadmin``` (Atenção! [x] na marcação do apache2)
+2. ```systemctl restart apache2```
+3. ```php -v```. Para acessar o phpmyuadmin(ferramenta para adminstrar o banco de dados via web)
 4. ip_do_servidor/phpmyadmin
 
+Agora segue o passo a passo para para instalar a última instalação do Wordpress
 
+5. Acesse o diretório: ```/var/www```
+6. ```wget https://wordpress.org/latest.tar.gz```
+7. Descompacta o arquivo: ```-xzvf latest.tar.gz```
+8. No diretório html exclui tudo (index.html)
+9. Para excluir, executa o comando: ```rm index.html``` após a execução do comando (```cd ..``` para voltar no ```/var/www```)
+
+Extrair e sincronizar os arquivos wordpress no diretório html 
+
+
+10. ```rsync -avP wordress/ /var/www/html```
+11. ```cd html```
+
+ATENÇÃO! mudar as permissões de todos os arquivos para aa apache (www-data)
+
+12. ```chown -r www-data:www-data /var/www/html```   
+     la -l
+
+Dica: Antes de prosseguir com a instalação, ajusta a memória do php para 256 ou 512m (E-commerce)  
+
+13. ```cd /etc/php 
+    cd apache2
+    ls
+    php.ini
+    cp php.ini php ini..bkp
+    nano php.ini
+    (procurar memory_limit e alterar de 128m para 512M)
+    memory_limit = 512M```
+
+Salva e reinicia o apache2
+
+No navegador de internet, digitar o ip do servidor   
