@@ -222,16 +222,15 @@ Segue o passo a passo para a instalação do Php
 3. ```php -v```. Para acessar o phpmyuadmin(ferramenta para adminstrar o banco de dados via web)
 4. ip_do_servidor/phpmyadmin
 
-Agora segue o passo a passo para para instalar a última instalação do Wordpress
+**E por último, segue o passo a passo para instalar o Wordpress**
 
 5. Acesse o diretório: ```/var/www```
 6. ```wget https://wordpress.org/latest.tar.gz```
 7. Descompacta o arquivo: ```-xzvf latest.tar.gz```
-8. No diretório html exclui tudo (index.html)
+8. No diretório html, exclua tudo (index.html)
 9. Para excluir, executa o comando: ```rm index.html``` após a execução do comando (```cd ..``` para voltar no ```/var/www```)
 
 Extrair e sincronizar os arquivos wordpress no diretório html 
-
 
 10. ```rsync -avP wordress/ /var/www/html```
 11. ```cd html```
@@ -239,7 +238,6 @@ Extrair e sincronizar os arquivos wordpress no diretório html
 ATENÇÃO! mudar as permissões de todos os arquivos para aa apache (www-data)
 
 12. ```chown -r www-data:www-data /var/www/html```   
-     la -l
 
 Dica: Antes de prosseguir com a instalação, ajusta a memória do php para 256 ou 512m (E-commerce)  
 
@@ -252,6 +250,6 @@ Dica: Antes de prosseguir com a instalação, ajusta a memória do php para 256 
     (procurar memory_limit e alterar de 128m para 512M)
     memory_limit = 512M```
 
-Salva e reinicia o apache2
+Salve e reinicie o apache2
 
-No navegador de internet, digitar o ip do servidor   
+No navegador de internet, digitar o ip do servidor.   
